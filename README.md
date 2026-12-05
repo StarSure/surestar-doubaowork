@@ -28,6 +28,8 @@
 | 教师班主任工作台 | [打开视频](https://www.douyin.com/video/7714652142543670912) | 豆包你好，帮我把GitHub项目“cyberdaddyleo/workstation-teacher”部署到本地，让我能直接打开运行 |
 | 中小学知识图谱 | [打开视频](https://www.douyin.com/video/7706174395929183345) | 豆包你好，请帮我部署并安装这个项目https://github.com/xiaoyang111222/cn-math-taxonomy。 |
 
+一二布布同主题对标：[Good生产力（豆包教程）](https://www.douyin.com/video/7715426356742652106) · [李达康（Codex / Swift，非同项目）](https://www.douyin.com/video/7697989106560146368) · [Ice（Codex）](https://www.douyin.com/video/7715301099762142502)。
+
 > 目录中的整理指令与来源原文在网页上分别标注，项目使用条件请查看对应项目页面。
 
 ## 使用方法

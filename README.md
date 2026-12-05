@@ -4,6 +4,10 @@
 
 看到喜欢的玩法，复制指令给豆包工作试试。网页左侧展示参考视频，右侧可一键复制提示词，支持搜索和分类。
 
+[![豆包工作灵感库网页界面](assets/screenshot.png)](https://starsure.github.io/surestar-doubaowork/)
+
+网页源代码在仓库根目录： [index.html](index.html)、[style.css](style.css)、[app.js](app.js) 和 [data.js](data.js)。
+
 ## 玩法目录
 
 | 玩法 | 参考视频 | 豆包工作指令 |

@@ -1,11 +1,38 @@
-# SureStar 豆包工作灵感库
+# 豆包工作灵感库
 
-一个简单的豆包工作玩法资料库：左侧查看参考视频，右侧复制提示词，也可按关键词和类别筛选。
+> **[▶ 打开可播放的视频和提示词网页](https://starsure.github.io/surestar-doubaowork/)**
 
-打开 index.html 即可使用，也可部署到 GitHub Pages。视频通过抖音官方播放器嵌入，未存储原视频；不可播放时可使用原视频链接。
+看到喜欢的玩法，复制指令给豆包工作试试。网页左侧展示参考视频，右侧可一键复制提示词，支持搜索和分类。
+
+## 玩法目录
+
+| 玩法 | 参考视频 | 豆包工作指令 |
+| --- | --- | --- |
+| 奶蛙电子圣诞树 | [打开视频](https://www.douyin.com/video/7715549509145104763) | 豆包你好，帮我安装 GitHub 上 xjsbx8/mochi-tree 项目到电脑桌面并运行。 |
+| 手势交互圣诞树 | [打开视频](https://www.douyin.com/video/7581253649755356645) | 做一个可交互的能识别手势、有动画效果的粉色梦幻代码圣诞树 |
+| Python 交互圣诞树 | [打开视频](https://www.douyin.com/video/7581253649755356645) | 请用 Python 帮我制作一个带动画效果的交互式圣诞树，支持鼠标交互，生成可在我的电脑上运行的完整项目，并告诉我如何启动。 |
+| 桌面图标跳舞 | [打开视频](https://www.douyin.com/video/7715383019250917225) | 帮我把github 上jiafufang63-cpu 的DesktopDance部署到桌面 |
+| 屏幕碎纸机 | [打开视频](https://www.douyin.com/video/7715334948237251492) | 豆包你好，帮我安装GitHub上的LionZLH/screen-shredder，并且创建桌面快捷方式。 |
+| 桌面下雪与堆雪人 | [打开视频](https://www.douyin.com/video/7715380768478910179) | 豆包你好，帮我安装Github上yike-shi/WINTER_IS_COMING，并且创建桌面快捷方式 |
+| 一二布布键盘桌宠 | [打开视频](https://www.douyin.com/video/7715450040881589672) | 豆包你好，帮我把github上的RedIce007/YIERBUBU部署到桌面 |
+| Lume 桌面美化 | [打开视频](https://www.douyin.com/video/7715040183863163643) | 帮我把github上HloongDev的Lumedesktop部署到我的电脑上，并在桌面创建快捷方式 |
+| 刘晓艳行动：背单词游戏 | [打开视频](https://www.douyin.com/video/7713987881626373395) | 帮我把GitHub项目“gityuanbao/liuxiaoyan-action”部署到桌面就可以了 |
+| 在 CAD 里玩 CS | [打开视频](https://www.douyin.com/video/7714650309826347904) | 帮我安装GitHub上mihonder/AutoCAD-CS，然后使用我的CAD打开它 |
+| 桌面图标打台球 | [打开视频](https://www.douyin.com/video/7706721618295682547) | 把GitHub上liuxiaogang-com/desktop-icon-billiards部署到本地 |
+| 图片转可编辑 PPT | [打开视频](https://www.douyin.com/video/7712498167342920869) | 帮我安装Github上的fatdog-pro/image-ppt，并调用skill把上传的图片转成可编辑矢量PPT，使用WPS PPT重画这张图，保持文字和图形可编辑，不要自动保存。 |
+| 教师班主任工作台 | [打开视频](https://www.douyin.com/video/7714652142543670912) | 豆包你好，帮我把GitHub项目“cyberdaddyleo/workstation-teacher”部署到本地，让我能直接打开运行 |
+| 中小学知识图谱 | [打开视频](https://www.douyin.com/video/7706174395929183345) | 豆包你好，请帮我部署并安装这个项目https://github.com/xiaoyang111222/cn-math-taxonomy。 |
+
+> 目录中的整理指令与来源原文在网页上分别标注，项目使用条件请查看对应项目页面。
+
+## 使用方法
+
+1. 打开上面的网页入口，搜索玩法。
+2. 查看参考视频并复制豆包工作指令。
+3. 在豆包电脑版切换到「工作」，粘贴指令并实际验证效果。
 
 ## 更新玩法
 
-编辑 data.js，照现有条目添加标题、类别、关键词、抖音视频 ID、提示词、提示词来源和项目链接。请核对仓库与对标视频，保留原作者和出处；不能确认原文时标注为整理指令。
+编辑 data.js，按现有条目添加名称、分类、关键词、参考视频 ID、指令和项目地址。保留原作者及来源。
 
-项目是第三方资源集合，不代表与豆包、抖音或项目作者有关联。各项目许可、图片、音频及视频的使用条件以其权利人说明为准。
+部分作品使用本地视频文件播放，其余提供原视频入口；项目、视频及素材权利属于各自权利人。

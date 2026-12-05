@@ -8,9 +8,9 @@
 
 | 玩法 | 参考视频 | 豆包工作指令 |
 | --- | --- | --- |
+| Python 交互圣诞树 | [打开视频](https://www.douyin.com/video/7581253649755356645) | 请用 Python 帮我制作一个带动画效果的交互式圣诞树，支持鼠标交互，生成可在我的电脑上运行的完整项目，并告诉我如何启动。 |
 | 奶蛙电子圣诞树 | [打开视频](https://www.douyin.com/video/7715549509145104763) | 豆包你好，帮我安装 GitHub 上 xjsbx8/mochi-tree 项目到电脑桌面并运行。 |
 | 手势交互圣诞树 | [打开视频](https://www.douyin.com/video/7581253649755356645) | 做一个可交互的能识别手势、有动画效果的粉色梦幻代码圣诞树 |
-| Python 交互圣诞树 | [打开视频](https://www.douyin.com/video/7581253649755356645) | 请用 Python 帮我制作一个带动画效果的交互式圣诞树，支持鼠标交互，生成可在我的电脑上运行的完整项目，并告诉我如何启动。 |
 | 桌面图标跳舞 | [打开视频](https://www.douyin.com/video/7715383019250917225) | 帮我把github 上jiafufang63-cpu 的DesktopDance部署到桌面 |
 | 屏幕碎纸机 | [打开视频](https://www.douyin.com/video/7715334948237251492) | 豆包你好，帮我安装GitHub上的LionZLH/screen-shredder，并且创建桌面快捷方式。 |
 | 桌面下雪与堆雪人 | [打开视频](https://www.douyin.com/video/7715380768478910179) | 豆包你好，帮我安装Github上yike-shi/WINTER_IS_COMING，并且创建桌面快捷方式 |

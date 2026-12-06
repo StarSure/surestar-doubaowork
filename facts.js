@@ -1,5 +1,6 @@
 // 项目平台来自对应项目的公开说明；未记录真实运行证据的均不标记为已实测。
 window.TOPIC_FACTS = {
+ 'ppt-master':{platforms:['mac','windows','linux'],platformLabel:'Mac / Windows / Linux',platformNote:'项目文档提供三平台安装说明；依赖和运行环境需核实',heat:{likes:'12.3万',value:123000,observedAt:'2026-12-06 08:04',source:'对标作品详情页（2026-10-20 发布）'}},
  'four-dancing-chickens':{platforms:['web'],platformLabel:'即梦网页版',platformNote:'同款教程使用网页工具；原片的制作方式未证实',heat:{likes:'3.6万',value:36000,observedAt:'2026-12-05 23:38',source:'对标作品搜索页'}},
  'python-tree':{platforms:[],platformLabel:'平台待核实',platformNote:'参考视频未核实是否采用 Python',heat:{likes:'123.5万',value:1235000,observedAt:'2026-12-06 02:18',source:'对标作品详情页（2025 年作品）'}},
  'mochi':{platforms:['web'],platformLabel:'浏览器（待实测）',platformNote:'网页效果，桌面运行方式待核实',heat:{likes:'7.1万',value:71000,observedAt:'2026-12-05 20:43',source:'对标作品搜索页'}},

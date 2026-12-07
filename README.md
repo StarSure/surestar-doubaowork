@@ -12,6 +12,7 @@
 
 | 玩法 | 参考视频 | 豆包工作指令 |
 | --- | --- | --- |
+| 罗小黑桌面宠物 | [打开视频](https://www.douyin.com/video/7716392623129127409) | 帮我把GitHub上的92lyzxx/xiaohei-pet安装在D盘，并创建快捷方式。 |
 | 奶蛙鼠标光标：Windows 指针皮肤 | [打开视频](https://www.douyin.com/video/7714770201569279153) | 豆包你好，帮我部署GitHub上的65636/naiwa-cursor，并且创建桌面快捷方式 |
 | RoboDust：扫地机器人清理桌面 | [打开视频](https://www.douyin.com/video/7706000348213638266) | 豆包你好，帮我安装 GitHub 上的 muhraufan/robodust 到我的 Mac，并先使用示例桌面演示。 |
 | PPT-Master：资料生成可编辑演示文稿 | [打开视频](https://www.douyin.com/video/7698425899205585275) | 豆包,你好!帮我安装GitHub上hugohe3的ppt-master技能 |

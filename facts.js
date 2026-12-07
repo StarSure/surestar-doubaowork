@@ -1,5 +1,6 @@
 // 项目平台来自对应项目的公开说明；未记录真实运行证据的均不标记为已实测。
 window.TOPIC_FACTS = {
+ 'xiaohei-pet':{platforms:['mac','windows'],platformLabel:'Windows 10 / 11（64位） / macOS 13+',platformNote:'项目提供双系统安装包；原指令 D 盘适用于 Windows，Mac 安装流程不同',heat:{likes:'763',value:763,observedAt:'2026-12-07 17:42',source:'对标作品搜索页（2026-12-07 11:04 发布）'}},
  'naiwa-cursor-65636':{platforms:['windows'],platformLabel:'Windows 10 / 11',platformNote:'项目文档说明为 Windows 指针皮肤，不代表 Mac 已适配',heat:{likes:'13.7万',value:137000,observedAt:'2026-12-07 09:55',source:'对标作品搜索页（2026-12-03 发布）'}},
  'robodust':{platforms:['mac','web'],platformLabel:'macOS 14+ / 浏览器演示',platformNote:'项目说明：Mac 支持 Intel 与 Apple 芯片；网页为演示',heat:{likes:'1830',value:1830,observedAt:'2026-12-07 09:55',source:'对标作品详情页（2026-11-09 发布）'}},
  'ppt-master':{platforms:['mac','windows','linux'],platformLabel:'Mac / Windows / Linux',platformNote:'项目文档提供三平台安装说明；依赖和运行环境需核实',heat:{likes:'12.3万',value:123000,observedAt:'2026-12-06 08:04',source:'对标作品详情页（2026-10-20 发布）'}},

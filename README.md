@@ -12,6 +12,7 @@
 
 | 玩法 | 参考视频 | 豆包工作指令 |
 | --- | --- | --- |
+| 星轨自习室：时团主题背单词 | [打开视频](https://www.douyin.com/video/7716250805204475215) | 请豆包下载 StarSure/startrack-vocab 并打开网页；这是依据本项目整理的指令。 |
 | 罗小黑桌面宠物 | [打开视频](https://www.douyin.com/video/7716392623129127409) | 帮我把GitHub上的92lyzxx/xiaohei-pet安装在D盘，并创建快捷方式。 |
 | 奶蛙鼠标光标：Windows 指针皮肤 | [打开视频](https://www.douyin.com/video/7714770201569279153) | 豆包你好，帮我部署GitHub上的65636/naiwa-cursor，并且创建桌面快捷方式 |
 | RoboDust：扫地机器人清理桌面 | [打开视频](https://www.douyin.com/video/7706000348213638266) | 豆包你好，帮我安装 GitHub 上的 muhraufan/robodust 到我的 Mac，并先使用示例桌面演示。 |

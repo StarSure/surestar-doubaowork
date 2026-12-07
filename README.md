@@ -12,6 +12,7 @@
 
 | 玩法 | 参考视频 | 豆包工作指令 |
 | --- | --- | --- |
+| RoboDust：扫地机器人清理桌面 | [打开视频](https://www.douyin.com/video/7706000348213638266) | 豆包你好，帮我安装 GitHub 上的 muhraufan/robodust 到我的 Mac，并先使用示例桌面演示。 |
 | PPT-Master：资料生成可编辑演示文稿 | [打开视频](https://www.douyin.com/video/7698425899205585275) | 豆包,你好!帮我安装GitHub上hugohe3的ppt-master技能 |
 | 四只小鸡跳团舞 | [打开视频](https://www.douyin.com/video/7714923085188029147) | [即梦 AI 同款教程](https://www.douyin.com/video/7715725430699760639)：上传参考视频及背景图，参考网页内整理提示词；不是豆包原始指令。 |
 | Python 交互圣诞树 | [打开视频](https://www.douyin.com/video/7581253649755356645) | 请用 Python 帮我制作一个带动画效果的交互式圣诞树，支持鼠标交互，生成可在我的电脑上运行的完整项目，并告诉我如何启动。 |

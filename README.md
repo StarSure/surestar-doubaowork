@@ -12,6 +12,7 @@
 
 | 玩法 | 参考视频 | 豆包工作指令 |
 | --- | --- | --- |
+| 水豚噜噜桌宠：拎起与换装 | [打开视频](https://www.douyin.com/video/7716768037286258843) | 帮我把github的north-cell/lulu_DeskTopPet桌宠安装在D盘并且在桌面设置快捷方式 |
 | 奶蛙互动桌宠：聊天与桌面整理 | [打开视频](https://www.douyin.com/video/7716176621297056384) | 豆包你好，我想要奶蛙桌宠，帮我安装github上SbongeBobybl/ NaiWaChatPet这个项目到我的电脑桌面，创建快捷方式。 |
 | 星轨自习室：时团主题背单词 | [打开视频](https://www.douyin.com/video/7716250805204475215) | 请豆包下载 StarSure/startrack-vocab 并打开网页；这是依据本项目整理的指令。 |
 | 罗小黑桌面宠物 | [打开视频](https://www.douyin.com/video/7716392623129127409) | 帮我把GitHub上的92lyzxx/xiaohei-pet安装在D盘，并创建快捷方式。 |

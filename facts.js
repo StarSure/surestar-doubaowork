@@ -1,5 +1,6 @@
 // 项目平台来自对应项目的公开说明；未记录真实运行证据的均不标记为已实测。
 window.TOPIC_FACTS = {
+ 'baixiaochun-pet':{"platforms":["windows"],"platformLabel":"Windows / WebView2 Runtime","platformNote":"README提供Windows运行包，内含.NET 8运行时；Mac未列为支持平台，未实测安装。","heat":{"likes":"1.7万","value":17000,"observedAt":"2026-12-12 11:05","source":"对标作品详情页显示约数（2026-12-11 16:39发布），非实时排名"}},
  'lulu-pet':{"platforms":["windows"],"platformLabel":"Windows 10 / 11","platformNote":"项目README列明Windows；仅核项目说明与对标画面，未实测安装。Mac未列为支持平台。","heat":{"likes":"1442","value":1442,"observedAt":"2026-12-09 10:01","source":"对标作品搜索页（2026-12-08 11:21 发布）"}},
  'naiwa-chatpet':{platforms:['windows'],platformLabel:'Windows 10 2004+ / Windows 11',platformNote:'项目提供 Windows x64 运行包；聊天需配置模型服务，Mac 未列为支持平台',heat:{likes:'1176',value:1176,observedAt:'2026-12-08 09:55',source:'对标作品搜索页（2026-12-06 21:06 发布）'}},
  'startrack-vocab':{platforms:['web','mac','windows'],platformLabel:'浏览器 / Mac / Windows',platformNote:'网页可本地浏览；Mac 实测打开网页和答题；豆包部署及 Windows 桌面快捷方式未验证',testStatus:'Mac 网页互动已验证',testNote:'2026-12-08 Mac 本地文件打开同版项目，实测进入自习室并答题；非豆包部署验证',heat:{likes:'3.3万',value:33000,observedAt:'2026-12-08 00:20',source:'对标作品详情页（2026-12-07 01:54 发布）'}},

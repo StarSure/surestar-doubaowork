@@ -12,6 +12,7 @@
 
 | 玩法 | 参考视频 | 豆包工作指令 |
 | --- | --- | --- |
+| 手势御剑：青竹蜂云剑阵 | [打开视频](https://www.douyin.com/video/7716037309400993074) | 豆包你好，帮我安装GitHub上NicoleZ-code的TheSwordArray项目 |
 | 白小纯真人形象桌宠 | [打开视频](https://www.douyin.com/video/7717963337757134114) | 豆包你好，帮我把GitHub上的这个PEIDACHUI/baixiaochun-pet部署到电脑桌面上 |
 | 水豚噜噜桌宠：拎起与换装 | [打开视频](https://www.douyin.com/video/7716768037286258843) | 帮我把github的north-cell/lulu_DeskTopPet桌宠安装在D盘并且在桌面设置快捷方式 |
 | 奶蛙互动桌宠：聊天与桌面整理 | [打开视频](https://www.douyin.com/video/7716176621297056384) | 豆包你好，我想要奶蛙桌宠，帮我安装github上SbongeBobybl/ NaiWaChatPet这个项目到我的电脑桌面，创建快捷方式。 |

@@ -1,5 +1,6 @@
 // 项目平台来自对应项目的公开说明；未记录真实运行证据的均不标记为已实测。
 window.TOPIC_FACTS = {
+ 'sword-array':{"platforms":["web"],"platformLabel":"浏览器 / 摄像头","platformNote":"项目README说明为浏览器手势3D演示；未核Mac或Windows本地部署及豆包接入。","heat":{"likes":"2.3万","value":23000,"observedAt":"2026-12-13 15:04","source":"原作品详情页公开显示约数（2026-12-06 12:05发布）"}},
  'baixiaochun-pet':{"platforms":["windows"],"platformLabel":"Windows / WebView2 Runtime","platformNote":"README提供Windows运行包，内含.NET 8运行时；Mac未列为支持平台，未实测安装。","heat":{"likes":"1.7万","value":17000,"observedAt":"2026-12-12 11:05","source":"对标作品详情页显示约数（2026-12-11 16:39发布），非实时排名"}},
  'lulu-pet':{"platforms":["windows"],"platformLabel":"Windows 10 / 11","platformNote":"项目README列明Windows；仅核项目说明与对标画面，未实测安装。Mac未列为支持平台。","heat":{"likes":"1442","value":1442,"observedAt":"2026-12-09 10:01","source":"对标作品搜索页（2026-12-08 11:21 发布）"}},
  'naiwa-chatpet':{platforms:['windows'],platformLabel:'Windows 10 2004+ / Windows 11',platformNote:'项目提供 Windows x64 运行包；聊天需配置模型服务，Mac 未列为支持平台',heat:{likes:'1176',value:1176,observedAt:'2026-12-08 09:55',source:'对标作品搜索页（2026-12-06 21:06 发布）'}},

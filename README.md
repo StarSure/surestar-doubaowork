@@ -12,6 +12,7 @@
 
 | 玩法 | 参考视频 | 豆包工作指令 |
 | --- | --- | --- |
+| 豆包工作调用 WPS 或 Excel 制表 | [打开视频](https://www.douyin.com/video/7719442315954659727) | 帮我安装GitHub上的yb2460/Harness-Anything技能。 |
 | CAD 自动画图与改图 | [打开视频](https://www.douyin.com/video/7718820051767315107) | 帮我把github上XiaoGuai23/cad-operations-skill技能安装到技能库。 |
 | 手势御剑：青竹蜂云剑阵 | [打开视频](https://www.douyin.com/video/7716037309400993074) | 豆包你好，帮我安装GitHub上NicoleZ-code的TheSwordArray项目 |
 | 白小纯真人形象桌宠 | [打开视频](https://www.douyin.com/video/7717963337757134114) | 豆包你好，帮我把GitHub上的这个PEIDACHUI/baixiaochun-pet部署到电脑桌面上 |

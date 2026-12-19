@@ -1,5 +1,6 @@
 // 项目平台来自对应项目的公开说明；未记录真实运行证据的均不标记为已实测。
 window.TOPIC_FACTS = {
+'iconfire':{"platforms": ["windows", "mac"], "platformLabel": "Windows x64 / Mac", "platformNote": "项目提供 Windows x64 和 Mac 通用版（Apple 芯片及 Intel）。Mac 版为临时签名，未经 Apple 公证。尚未实测豆包部署。", "heat": {"likes": "865", "value": 865, "observedAt": "2026-12-19 09:43", "source": "抖音搜索卡（2026-12-18 01:18 发布）"}},
  'harness-wps':{"platforms": ["windows"], "platformLabel": "Windows 10 / 11", "platformNote": "项目要求 Python 3.10+ 和 pywin32，制表需本地 WPS 或 Microsoft Office。未核实 Mac 支持。", "heat": {"likes": "1810", "value": 1810, "observedAt": "2026-12-16 09:58", "source": "原作品搜索卡（2026-12-15 16:18 发布）"}},
  'cad-operations':{"platforms": ["mac", "windows", "linux"], "platformLabel": "Mac / Windows / Linux", "platformNote": "项目提供三平台本地安装说明，需要 Python 3.11 或更高版本。尚未验证豆包能否直接调用。", "heat": {"likes": "3.9万", "value": 39000, "observedAt": "2026-12-15 20:36", "source": "原作品搜索卡显示约数（2026-12-14 00:04 发布）"}},
  'sword-array':{"platforms":["web"],"platformLabel":"浏览器 / 摄像头","platformNote":"项目README说明为浏览器手势3D演示；未核Mac或Windows本地部署及豆包接入。","heat":{"likes":"2.3万","value":23000,"observedAt":"2026-12-13 15:04","source":"原作品详情页公开显示约数（2026-12-06 12:05发布）"}},

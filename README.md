@@ -12,6 +12,7 @@
 
 | 玩法 | 参考视频 | 豆包工作指令 |
 | --- | --- | --- |
+| 年终总结反转 · 15 页汇报模板 | [打开视频](https://www.douyin.com/video/7720937609740603877) | 整理指令 豆包你好，请从 GitHub 的 jianinnnn-code/naiwa-report 项目 v1.0.0 发布页下载 naiwa-report-v1.0.0.pptx 到桌面，核对发布页的 SHA-256，不覆盖已有文件，不自动打开。 |
 | 跨年桌面图标烟花 | [打开视频](https://www.douyin.com/video/7720323466582874233) | 豆包，帮我部署github上的 liuxiaogang-com/iconfire到我的桌面。 |
 | 豆包工作调用 WPS 或 Excel 制表 | [打开视频](https://www.douyin.com/video/7719442315954659727) | 帮我安装GitHub上的yb2460/Harness-Anything技能。 |
 | CAD 自动画图与改图 | [打开视频](https://www.douyin.com/video/7718820051767315107) | 帮我把github上XiaoGuai23/cad-operations-skill技能安装到技能库。 |

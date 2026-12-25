@@ -1,5 +1,7 @@
 // 项目平台来自对应项目的公开说明；未记录真实运行证据的均不标记为已实测。
 window.TOPIC_FACTS = {
+"pc-checkup":{"platforms": ["windows"], "platformLabel": "Windows 参考", "platformNote": "参考视频为 Windows 场景，豆包读取范围取决于本机权限。", "heat": {"likes": "6426", "value": 6426, "observedAt": "2026-12-25 11:54", "source": "原作详情页，约11:54观察（12月23日16:45发布）"}},
+"ascii-card":{"platforms": ["web"], "platformLabel": "浏览器", "platformNote": "作者描述为交互网页，未实测特定系统。", "heat": {"likes": "7955", "value": 7955, "observedAt": "2026-12-25 20:36", "source": "抖音搜索卡（12月10日17:32发布）"}},
 'naiwa-report':{"platforms": [], "platformLabel": "PPTX · 系统待核", "platformNote": "需能打开 PPTX 的演示软件。Mac、Windows 上的放映效果及豆包下载均未实测。", "heat": {"likes": "7917", "value": 7917, "observedAt": "2026-12-20 20:41", "source": "抖音搜索卡（2026-12-19 17:01 发布）"}},
 'iconfire':{"platforms": ["windows", "mac"], "platformLabel": "Windows x64 / Mac", "platformNote": "项目提供 Windows x64 和 Mac 通用版（Apple 芯片及 Intel）。Mac 版为临时签名，未经 Apple 公证。尚未实测豆包部署。", "heat": {"likes": "865", "value": 865, "observedAt": "2026-12-19 09:43", "source": "抖音搜索卡（2026-12-18 01:18 发布）"}},
  'harness-wps':{"platforms": ["windows"], "platformLabel": "Windows 10 / 11", "platformNote": "项目要求 Python 3.10+ 和 pywin32，制表需本地 WPS 或 Microsoft Office。未核实 Mac 支持。", "heat": {"likes": "1810", "value": 1810, "observedAt": "2026-12-16 09:58", "source": "原作品搜索卡（2026-12-15 16:18 发布）"}},

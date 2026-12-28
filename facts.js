@@ -1,6 +1,7 @@
 // 项目平台来自对应项目的公开说明；未记录真实运行证据的均不标记为已实测。
 window.TOPIC_FACTS = {
-"word-exam":{"platforms": [], "platformLabel": "电脑版 · 系统待核", "platformNote": "需有 Word 技能入口。Windows 和 Mac 均未实测。", "heat": {"likes": "3.9万", "value": 39000, "observedAt": "2026-12-27 09:39", "source": "抖音原作详情页（12月25日17:36发布）"}},
+"word-paper-outline":{"platforms": [], "platformLabel": "电脑版 · 系统待核", "platformNote": "需有 Word 技能入口。WPS 联动和 Mac、Windows 兼容性均未实测。", "heat": {"likes": "9128", "value": 9128, "observedAt": "2026-12-28 09:54", "source": "抖音搜索卡（12月27日14:06发布）"}},
+"word-exam":{"platforms": [], "platformLabel": "电脑版 · 系统待核", "platformNote": "需有 Word 技能入口。Windows 和 Mac 均未实测。", "heat": {"likes": "4.5万", "value": 45000, "observedAt": "2026-12-28 09:54", "source": "抖音原作详情页（12月25日17:36发布）"}},
 "pc-checkup":{"platforms": ["windows"], "platformLabel": "Windows 参考", "platformNote": "参考视频为 Windows 场景，豆包读取范围取决于本机权限。", "heat": {"likes": "6426", "value": 6426, "observedAt": "2026-12-25 11:54", "source": "原作详情页，约11:54观察（12月23日16:45发布）"}},
 "ascii-card":{"platforms": ["web"], "platformLabel": "浏览器", "platformNote": "作者描述为交互网页，未实测特定系统。", "heat": {"likes": "7955", "value": 7955, "observedAt": "2026-12-25 20:36", "source": "抖音搜索卡（12月10日17:32发布）"}},
 'naiwa-report':{"platforms": [], "platformLabel": "PPTX · 系统待核", "platformNote": "需能打开 PPTX 的演示软件。Mac、Windows 上的放映效果及豆包下载均未实测。", "heat": {"likes": "7917", "value": 7917, "observedAt": "2026-12-20 20:41", "source": "抖音搜索卡（2026-12-19 17:01 发布）"}},

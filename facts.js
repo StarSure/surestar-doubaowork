@@ -1,5 +1,7 @@
 // 项目平台来自对应项目的公开说明；未记录真实运行证据的均不标记为已实测。
 window.TOPIC_FACTS = {
+"work-recap-2026":{"platforms": ["mac"], "platformLabel": "Mac 客户端", "platformNote": "Windows 未核实。活动入口可能随时间和账号变化。", "heat": {"likes": "4.8万", "value": 48000, "observedAt": "2026-12-30 20:41", "source": "原作详情页（12月30日09:40发布）"}, "testStatus": "Mac 已实测", "testNote": "2026-12-30 Mac 客户端实录确认年度报告可生成，活动卡显示额度到账，未核实实物兑换。"},
+"task-plan":{"platforms": [], "platformLabel": "系统待核", "platformNote": "示例仅要求输出文字清单。", "heat": {"likes": "1.3万", "value": 13000, "observedAt": "2026-12-30 20:41", "source": "原作详情页（12月27日12:00发布）"}},
 "html-exam":{"platforms": ["web"], "platformLabel": "浏览器 · HTML", "platformNote": "原指令使用 Windows 路径，Mac 需更换路径。生成与交互尚未实测。", "heat": {"likes": "2800", "value": 2800, "observedAt": "2026-12-30 09:41", "source": "抖音搜索卡（12月27日18:25发布）"}},
 "exploded-diagram":{"platforms": ["web"], "platformLabel": "浏览器 · HTML", "platformNote": "示例要求浏览器支持 SVG 和 JavaScript。", "testStatus": "圆珠笔示例未实测", "testNote": "请检查零件重叠、标注位置及复位效果。", "heat": {"likes": "7.4万", "value": 74000, "observedAt": "2026-12-29 19:08", "source": "原作详情页（12月25日12:48发布）"}},
 "word-paper-outline":{"platforms": [], "platformLabel": "电脑版 · 系统待核", "platformNote": "需有 Word 技能入口。WPS 联动和 Mac、Windows 兼容性均未实测。", "heat": {"likes": "10.5万", "value": 105000, "observedAt": "2026-12-30 09:41", "source": "抖音原作详情页（12月27日14:06发布）"}},
